@@ -1,0 +1,95 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Breakfast",
+      "isSuperCategory": 1,
+      "subcategories": [
+        {
+          "id": 11,
+          "name": "Pizza",
+          "isCategory": 1,
+          "items": [
+            {
+              "id": 111,
+              "name": "Large",
+              "items": [
+                {
+                  "id": 201,
+                  "name": "Lg Meat Lovers Pizza",
+                  "price": 10
+                },
+                {
+                  "id": 202,
+                  "name": "Lg Steak Lovers Pizza",
+                  "price": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": 12,
+          "name": "Pasta",
+          "isCategory": 1,
+          "items": [
+            {
+              "id": 121,
+              "name": "Fettuccine",  "price": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Spaghetti",
+      "price": 10,
+      "subcategories": [
+        {
+          "id": 21,
+          "name": "Cheese Pizza",  "items": [
+          {
+            "id": 211,
+            "name": "Cheese Pizza",  "price": 12
+          }
+        ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Lunch",
+      "subcategories": [
+        {
+          "id": 31,
+          "name": "Burger",
+          "items": [
+
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Drinks",
+      "subcategories": [
+        {
+          "id": 51,
+          "name": "Cold Drinks",  "items": [
+
+        ]
+        }
+      ]
+    },
+    {
+      "id": 511,
+      "name": "Coke",  "price": 2
+    },
+    {
+      "id": 6,
+      "name": "Bread",  "subcategories": [
+    ]
+    }
+  ]
+}
